@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Your music
+original/
+converted/
+
+# FFmpeg (不上传，可让用户自行安装)
+ffmpeg.exe
+ffprobe.exe
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Spyder
+.spyproject/
